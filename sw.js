@@ -1,4 +1,4 @@
-var C = 'diary-site-v6';
+var C = 'diary-site-v7';
 var FILES = ['./', 'index.html', 'app.html', 'gas.js', 'config.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-180.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(C).then(function (c) { return Promise.all(FILES.map(function (f) { return c.add(f).catch(function () {}); })); }));

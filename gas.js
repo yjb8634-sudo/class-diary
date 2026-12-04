@@ -9,13 +9,18 @@
   function api(fn, args) {
     if (!API) return Promise.reject(new Error('config.js 에 Apps Script 주소가 없어요.'));
     var t0 = Date.now(), note = function (ok) { DIAG.push([fn, Date.now() - t0, ok, Math.round((Date.now() - PAGE0) / 100) / 10]); if (DIAG.length > 40) DIAG.shift(); var L = lsGet('diag') || []; L.push([fn, Date.now() - t0, ok, (location.search || '/').slice(0, 24), Date.now()]); lsSet('diag', L.slice(-30)); };
+    /* 서버(Apps Script)가 끝없이 답하지 않으면 90초 뒤 멈추고 알려 줍니다 (빙글빙글만 도는 것 방지) */
+    var ac = window.AbortController ? new AbortController() : null, slow = false;
+    var to = ac ? setTimeout(function () { slow = true; ac.abort(); }, 90000) : 0;
     return fetch(API, {
       method: 'POST',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
       body: JSON.stringify({ __fn: fn, args: args || [] }),
       redirect: 'follow',
-      credentials: 'omit'
+      credentials: 'omit',
+      signal: ac ? ac.signal : undefined
     }).then(function (r) {
+      clearTimeout(to);
       if (!r.ok) throw new Error('서버가 응답하지 않아요. (' + r.status + ')');
       return r.text();
     }).then(function (t) {
@@ -27,7 +32,9 @@
       note(1);
       return res.v;
     }, function (e) {
+      clearTimeout(to);
       note(0);
+      if (slow) throw new Error('서버(Apps Script)가 90초 넘게 답하지 않아요. 잠시 뒤 다시 들어가 보시고, 계속 그러면 Apps Script 편집기의 [실행] 기록을 확인해 주세요.');
       if (e && e.message && /서버|응답|config/.test(e.message)) throw e;
       throw new Error('인터넷 연결을 확인해 주세요.');
     });
