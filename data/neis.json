@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 04:20",
+ "updated": "2026-12-14 17:57",
  "school": {
   "name": "강릉제일고등학교",
   "atpt": "K10",
@@ -136,170 +136,6 @@
   ]
  },
  "timetable": {
-  "2026-12-07": [
-   {
-    "period": 1,
-    "subject": "공통수학2"
-   },
-   {
-    "period": 2,
-    "subject": "통합과학2"
-   },
-   {
-    "period": 3,
-    "subject": "한국사2"
-   },
-   {
-    "period": 4,
-    "subject": "공통영어2"
-   },
-   {
-    "period": 5,
-    "subject": "통합사회2"
-   },
-   {
-    "period": 6,
-    "subject": "공통국어2"
-   },
-   {
-    "period": 7,
-    "subject": "생활과학 탐구A"
-   }
-  ],
-  "2026-12-08": [
-   {
-    "period": 1,
-    "subject": "공통영어2"
-   },
-   {
-    "period": 2,
-    "subject": "공통국어2"
-   },
-   {
-    "period": 3,
-    "subject": "미술"
-   },
-   {
-    "period": 4,
-    "subject": "체육2"
-   },
-   {
-    "period": 5,
-    "subject": "통합사회2"
-   },
-   {
-    "period": 6,
-    "subject": "통합과학2"
-   },
-   {
-    "period": 7,
-    "subject": "진로활동"
-   }
-  ],
-  "2026-12-09": [
-   {
-    "period": 1,
-    "subject": "공통수학2"
-   },
-   {
-    "period": 2,
-    "subject": "통합과학2"
-   },
-   {
-    "period": 3,
-    "subject": "공통국어2"
-   },
-   {
-    "period": 4,
-    "subject": "생활과학 탐구A"
-   },
-   {
-    "period": 5,
-    "subject": "공통영어2"
-   },
-   {
-    "period": 6,
-    "subject": "동아리활동"
-   }
-  ],
-  "2026-12-10": [
-   {
-    "period": 1,
-    "subject": "과학탐구실험2"
-   },
-   {
-    "period": 2,
-    "subject": "통합사회2"
-   },
-   {
-    "period": 3,
-    "subject": "체육2"
-   },
-   {
-    "period": 4,
-    "subject": "공통영어2"
-   },
-   {
-    "period": 5,
-    "subject": "자율·자치활동"
-   },
-   {
-    "period": 6,
-    "subject": "생활과학 탐구A"
-   },
-   {
-    "period": 7,
-    "subject": "공통수학2"
-   }
-  ],
-  "2026-12-11": [
-   {
-    "period": 1,
-    "subject": "통합사회2"
-   },
-   {
-    "period": 2,
-    "subject": "한국사2"
-   },
-   {
-    "period": 3,
-    "subject": "미술"
-   },
-   {
-    "period": 4,
-    "subject": "공통국어2"
-   },
-   {
-    "period": 5,
-    "subject": "공통수학2"
-   },
-   {
-    "period": 6,
-    "subject": "한국사2"
-   },
-   {
-    "period": 7,
-    "subject": "통합과학2"
-   }
-  ],
-  "2026-12-12": [
-   {
-    "period": 1,
-    "subject": "토요휴업일"
-   },
-   {
-    "period": 2,
-    "subject": "토요휴업일"
-   },
-   {
-    "period": 3,
-    "subject": "토요휴업일"
-   },
-   {
-    "period": 4,
-    "subject": "토요휴업일"
-   }
-  ],
   "2026-12-14": [
    {
     "period": 1,
@@ -368,6 +204,170 @@
    {
     "period": 3,
     "subject": "2회고사(1,2학년)공통영어2"
+   }
+  ],
+  "2026-12-19": [
+   {
+    "period": 1,
+    "subject": "토요휴업일"
+   },
+   {
+    "period": 2,
+    "subject": "토요휴업일"
+   },
+   {
+    "period": 3,
+    "subject": "토요휴업일"
+   },
+   {
+    "period": 4,
+    "subject": "토요휴업일"
+   }
+  ],
+  "2026-12-21": [
+   {
+    "period": 1,
+    "subject": "공통수학2"
+   },
+   {
+    "period": 2,
+    "subject": "통합과학2"
+   },
+   {
+    "period": 3,
+    "subject": "한국사2"
+   },
+   {
+    "period": 4,
+    "subject": "공통영어2"
+   },
+   {
+    "period": 5,
+    "subject": "통합사회2"
+   },
+   {
+    "period": 6,
+    "subject": "공통국어2"
+   },
+   {
+    "period": 7,
+    "subject": "생활과학 탐구A"
+   }
+  ],
+  "2026-12-22": [
+   {
+    "period": 1,
+    "subject": "공통영어2"
+   },
+   {
+    "period": 2,
+    "subject": "공통국어2"
+   },
+   {
+    "period": 3,
+    "subject": "미술"
+   },
+   {
+    "period": 4,
+    "subject": "체육2"
+   },
+   {
+    "period": 5,
+    "subject": "통합사회2"
+   },
+   {
+    "period": 6,
+    "subject": "통합과학2"
+   },
+   {
+    "period": 7,
+    "subject": "진로활동"
+   }
+  ],
+  "2026-12-23": [
+   {
+    "period": 1,
+    "subject": "공통수학2"
+   },
+   {
+    "period": 2,
+    "subject": "통합과학2"
+   },
+   {
+    "period": 3,
+    "subject": "공통국어2"
+   },
+   {
+    "period": 4,
+    "subject": "생활과학 탐구A"
+   },
+   {
+    "period": 5,
+    "subject": "공통영어2"
+   },
+   {
+    "period": 6,
+    "subject": "동아리활동"
+   }
+  ],
+  "2026-12-24": [
+   {
+    "period": 1,
+    "subject": "과학탐구실험2"
+   },
+   {
+    "period": 2,
+    "subject": "통합사회2"
+   },
+   {
+    "period": 3,
+    "subject": "체육2"
+   },
+   {
+    "period": 4,
+    "subject": "한국사2"
+   },
+   {
+    "period": 5,
+    "subject": "자율·자치활동"
+   },
+   {
+    "period": 6,
+    "subject": "생활과학 탐구A"
+   },
+   {
+    "period": 7,
+    "subject": "공통수학2"
+   }
+  ],
+  "2026-12-25": [
+   {
+    "period": 1,
+    "subject": "성탄절"
+   },
+   {
+    "period": 2,
+    "subject": "성탄절"
+   },
+   {
+    "period": 3,
+    "subject": "성탄절"
+   },
+   {
+    "period": 4,
+    "subject": "성탄절"
+   },
+   {
+    "period": 5,
+    "subject": "성탄절"
+   },
+   {
+    "period": 6,
+    "subject": "성탄절"
+   },
+   {
+    "period": 7,
+    "subject": "성탄절"
    }
   ]
  },
