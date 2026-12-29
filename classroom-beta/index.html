@@ -1775,7 +1775,7 @@ function vLoginDrv(){
         <div class="l2-f"><h3>설문 · 투표 · 현황 조사</h3><ul><li>학생이 TV에서 번호를 누르고 답하면 바로 집계돼요</li><li>학교 양식(엑셀 .xlsx · 한글 .hwpx)을 그대로 올리고 양식대로 내려받기</li><li>익명 조사 · 결과 공개 선택, 이미 낸 답은 학생 PIN으로만 바꾸기</li></ul></div>
         <div class="l2-f"><h3>학생 호출 · 상담 · 건의</h3><ul><li>학생 호출과 답장("네, 갈게요" · "지금 없어요")</li><li>학생이 TV에서 상담 날짜 · 시간을 신청해요</li><li>이름 없이 남기는 건의함</li></ul></div>
         <div class="l2-f"><h3>시간표 · 급식 · 학사일정 · 날씨</h3><ul><li>학교만 고르면 나이스에서 시간표 · 급식 · 학사일정을 받아 와요</li><li>지금 몇 교시인지, 다음 시간은 무엇인지 TV가 알려 줘요</li><li>학교 지역 날씨 · 미세먼지</li></ul></div>
-        <div class="l2-f"><h3>교실 TV 소리 · 타이머</h3><ul><li>수업 1분 전 종소리</li><li>점심 · 청소 시간 노래, 생일 축하 노래</li><li>모둠 활동 · 쪽지 시험용 타이머 (모두 켜고 끌 수 있어요)</li></ul></div>
+        <div class="l2-f"><h3>교실 TV 소리 · 교실 도구</h3><ul><li>랜덤 뽑기 · 자리배치 (자리표는 교실 TV에만 저장)</li><li>수업 1분 전 종소리</li><li>점심 · 청소 시간 노래, 생일 축하 노래</li><li>모둠 활동 · 쪽지 시험용 타이머 (모두 켜고 끌 수 있어요)</li></ul></div>
         <div class="l2-f"><h3>어디서나 관리</h3><ul><li>PC · 휴대폰 브라우저에서 같은 화면으로</li><li>바탕화면 · 홈 화면에 앱처럼 설치</li><li>우리 반 백업 · 되살리기</li></ul></div></div>`)}
 
     ${sec('start', '시작하기', '10분이면 교실 TV가 켜져요', `<ol class="l2-steps">
@@ -3077,7 +3077,7 @@ function sndBoxHtml(K){
     <div class="${K.row}" style="margin-top:8px;align-items:center">음악 크기 <input type="range" id="sndVol" min="5" max="100" step="5" value="${o.vol}" style="width:180px"> <span id="sndVolV">${o.vol}</span></div>
     <div class="${K.row}" style="margin-top:12px">${chk('sndChime', o.chime, '수업 시작 1분 전 종소리')}${chk('sndFlash', o.flash, '긴급 호출 알림음')}${chk('sndBday', o.bday, '생일 이름을 누르면 생일 축하 노래')}</div>
     <div class="${K.row}" style="margin-top:8px;align-items:center">효과음 크기 <input type="range" id="sndFx" min="10" max="100" step="10" value="${o.fxVol}" style="width:180px"> <span id="sndFxV">${o.fxVol}</span></div>
-    <p class="${K.small}" style="margin-top:6px">⏱ 타이머: 교실 TV 오른쪽 위 ⏱ 단추로 1~50분을 재고, 끝나면 종소리가 세 번 울려요.</p>
+    <p class="${K.small}" style="margin-top:6px">⏱ 타이머: 교실 TV 오른쪽 위 ⏱ 단추로 1~50분을 재고, 끝나면 종소리가 세 번 울려요. 옆의 🎲 단추로 랜덤 뽑기와 자리배치도 할 수 있어요.</p>
     <div class="${K.row}" style="margin-top:12px;justify-content:flex-end">
       <button class="${K.btn}" data-${K.act}="sndoff">${off ? '오늘 음악 다시 켜기' : '🔇 오늘은 음악 끄기'}</button>
       <button class="${K.pri}" data-${K.act}="sndsave">저장</button></div>
